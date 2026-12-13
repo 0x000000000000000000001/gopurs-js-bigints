@@ -1,1 +1,33 @@
-spago.go.yaml
+package:
+  name: js-bigints
+  dependencies:
+    - integers
+    - maybe
+    - prelude
+
+  test:
+    main: Test.Main
+    dependencies:
+      - assert
+      - console
+      - effect
+      - numbers
+
+workspace:
+  packageSet:
+    registry: 77.10.1
+  extraPackages:
+    assert:
+      path: "../gopurs-assert"
+    console:
+      path: "../gopurs-console"
+    effect:
+      path: "../gopurs-effect"
+    functions:
+      path: "../gopurs-functions"
+    integers:
+      path: "../gopurs-integers"
+    numbers:
+      path: "../gopurs-numbers"
+    prelude:
+      path: "../gopurs-prelude"

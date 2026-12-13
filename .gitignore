@@ -1,4 +1,7 @@
-.DS_Store
-.purmeta/
-.spago/
 output/
+.spago/
+.build/
+.cache/
+.purmeta/
+spago.lock
+.DS_Store
